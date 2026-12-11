@@ -61,7 +61,7 @@ st.markdown(
 # --------------------------------------------------
 
 # Change this only if your CSV has a different filename.
-CSV_FILE = "charts_albums_weekly.csv"
+CSV_FILE = "data/chartpulse_albums.csv"
 
 
 @st.cache_data
@@ -128,12 +128,12 @@ rank_column = find_column(
 
 song_column = find_column(
     df.columns,
-    ["track_name", "song_name", "title", "track", "song"]
+    ["album_name", "track_name", "song_name", "title", "track", "song"]
 )
 
 artist_column = find_column(
     df.columns,
-    ["artist_name", "artist", "artists", "performer"]
+    ["artist_names", "artist_name", "artist", "artists", "performer"]
 )
 
 streams_column = find_column(
